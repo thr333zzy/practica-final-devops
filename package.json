@@ -1,0 +1,16 @@
+{
+  "name": "practica-final-devops",
+  "version": "1.0.0",
+  "description": "Practica final DevOps: aplicacion web Hola Mundo con CI/CD",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/app.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
